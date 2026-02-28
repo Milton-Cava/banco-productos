@@ -1,0 +1,53 @@
+/* Alerta visual reutilizable */
+.alert {
+  position: fixed;
+  top: 32px;
+  right: 32px;
+  left: auto;
+  transform: none;
+  min-width: 280px;
+  max-width: 90vw;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+  z-index: 9999;
+  text-align: center;
+  opacity: 0.98;
+  transition: opacity 0.3s, top 0.3s, right 0.3s;
+  pointer-events: auto;
+}
+.alert.show {
+  animation: slide-in-right 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+@keyframes slide-in-right {
+  0% {
+    opacity: 0;
+    right: -400px;
+  }
+  100% {
+    opacity: 0.98;
+    right: 32px;
+  }
+}
+.alert-success {
+  background: #e6ffed;
+  color: #1b5e20;
+  border: 1px solid #43a047;
+}
+.alert-error {
+  background: #ffebee;
+  color: #b71c1c;
+  border: 1px solid #e53935;
+}
+.alert-info {
+  background: #e3f2fd;
+  color: #0d47a1;
+  border: 1px solid #1976d2;
+}
+.alert-warning {
+  background: #fff8e1;
+  color: #ff6f00;
+  border: 1px solid #ffa000;
+}

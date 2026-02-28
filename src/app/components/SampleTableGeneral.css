@@ -1,0 +1,94 @@
+.table-container {
+  width: 100%;
+  margin: 24px 0;
+}
+.sample-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+.sample-table th,
+.sample-table td {
+  border: 1px solid #e0e0e0;
+  padding: 8px 12px;
+  text-align: left;
+}
+.sample-table th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+.no-data {
+  padding: 24px;
+  text-align: center;
+  color: #888;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+.pagination button {
+  padding: 6px 16px;
+  border: none;
+  background: #1976d2;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.pagination button:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
+}
+
+/* --- MODAL DE CONFIRMACIÓN --- */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px 24px 16px 24px;
+  min-width: 340px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  text-align: center;
+}
+.modal-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  justify-content: center;
+}
+.btn-cancel {
+  background: #f4f6fa;
+  color: #223;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 32px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-confirm {
+  background: #fff7cc;
+  color: #bba600;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 32px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn-confirm[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
