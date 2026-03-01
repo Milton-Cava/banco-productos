@@ -1,59 +1,120 @@
-# BANCOPRODUCTOS
+# BANCO PRODUCTOS
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
+Sistema de gestión de productos financieros desarrollado con [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
 
-## Development server
+## 📋 Requisitos previos
 
-To start a local development server, run:
+- Node.js 18.x o superior
+- npm 10.x o superior
+- Angular CLI 21.2.0
+
+## 🚀 Instalación
+
+1. **Clonar el repositorio**
+   ```bash
+   git clone https://github.com/Milton-Cava/banco-productos.git
+   cd banco-productos
+   ```
+
+2. **Instalar dependencias**
+   ```bash
+   npm install
+   ```
+
+## 💻 Levantar la aplicación
+
+### Servidor de desarrollo
+
+Para iniciar el servidor de desarrollo local:
+
+```bash
+npm start
+```
+
+O directamente con Angular CLI:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+La aplicación estará disponible en `http://localhost:4200/`. Los cambios en el código se reflejan automáticamente en el navegador.
 
-## Code scaffolding
+### Variables de entorno
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+El proyecto usa variables de entorno configuradas en:
+- `src/environments/environments.ts` - Desarrollo
 
-```bash
-ng generate component component-name
-```
+Asegúrate de configurar la URL del backend en `apiUrl`.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🏗️ Build de producción
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Para compilar el proyecto para producción:
 
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Los archivos optimizados se generarán en el directorio `dist/`.
 
-## Running unit tests
+## 🧪 Pruebas unitarias
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+El proyecto usa **Jest** como runner de pruebas unitarias.
+
+### Ejecutar todas las pruebas
 
 ```bash
-ng test
+npm test
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### Modo watch (desarrollo)
 
 ```bash
-ng e2e
+npm run test:watch
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### Generar reporte de cobertura
 
-## Additional Resources
+```bash
+npm run test:coverage
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+El reporte se generará en la carpeta `coverage/`.
+
+## 📁 Estructura del proyecto
+
+```
+src/
+├── app/
+│   ├── components/        # Componentes reutilizables
+│   ├── global/           # Servicios y actions globales
+│   ├── interfaces/       # Tipos e interfaces TypeScript
+│   ├── producto/         # Módulo de productos
+│   ├── router/           # Configuración de rutas
+│   └── services/         # Servicios HTTP
+├── environments/         # Configuración de entornos
+└── styles.scss          # Estilos globales
+```
+
+## 🛠️ Tecnologías principales
+
+- **Angular 21** - Framework principal
+- **TypeScript 5.9** - Lenguaje
+- **RxJS 7.8** - Programación reactiva
+- **Jest 30** - Testing unitario
+- **Signals** - State management
+- **Standalone Components** - Arquitectura moderna
+
+## 📱 Características
+
+- ✅ CRUD completo de productos
+- ✅ Validación de formularios
+- ✅ Modal de confirmación
+- ✅ Sistema de alertas
+- ✅ Diseño responsive (móvil/tablet/desktop)
+- ✅ Paginación y búsqueda
+- ✅ Pruebas unitarias con Jest
+
+## 📚 Recursos adicionales
+
+Para más información sobre Angular CLI, visita la [documentación oficial](https://angular.dev/tools/cli).
+
